@@ -39,7 +39,7 @@ I'm an incoming **M.S. in Electrical & Computer Engineering (MSECE)** student at
 
 # Highlights
 
-- 🎓 Incoming MSECE Student — Carnegie Mellon University Africa
+- 🎓 MSECE Student — Carnegie Mellon University Africa
 - 🥈 Second Best Graduating Student, Electrical & Electronic Engineering
 - 🤖 AI Automation Developer specializing in AI Agents, RAG Systems & Workflow Automation
 - ⚙️ Embedded Systems Engineer with hands-on IoT and robotics experience
