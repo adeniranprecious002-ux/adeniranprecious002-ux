@@ -159,16 +159,19 @@ AI & Automation
 
 ---
 
-# GitHub Stats
+<h1 align="center">📊 GitHub Stats</h1>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=adeniranprecious002-ux&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    src="https://github-stats-extended.vercel.app/api?username=adeniranprecious002-ux&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"
     height="170"
     alt="Precious Adebayo Adeniran GitHub Stats"
   />
+</p>
+
+<p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=adeniranprecious002-ux&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=adeniranprecious002-ux&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true"
     height="170"
     alt="Most Used Languages"
   />
