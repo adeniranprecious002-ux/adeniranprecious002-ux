@@ -159,7 +159,7 @@ AI & Automation
 
 ---
 
-<h1 align="center">📊 GitHub Stats</h1>
+# 📊 GitHub Stats
 
 <p align="center">
   <img
