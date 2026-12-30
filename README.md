@@ -1,4 +1,4 @@
-# <p align="center">Hi, I'm Precious Adeniran Adebayo 👋</p>
+# <p align="center">Hi, I'm Precious Adebayo Adeniran👋</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A18,100:FF6B00&height=180&section=header&text=Precious%20Adeniran%20Adebayo&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20Engineer%20%7C%20AI%20Automation%20Expert&descAlignY=58&descSize=18"/>
