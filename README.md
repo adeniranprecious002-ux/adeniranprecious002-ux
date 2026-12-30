@@ -1,7 +1,11 @@
 # <p align="center">Hi, I'm Precious Adebayo Adeniran👋</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A18,100:FF6B00&height=180&section=header&text=Precious%20Adeniran%20Adebayo&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20Engineer%20%7C%20AI%20Automation%20Expert&descAlignY=58&descSize=18"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:050A18,100:FF6B00&height=180&section=header&text=Precious%20Adebayo%20Adeniran&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20Engineer%20%7C%20AI%20Automation%20Expert&descAlignY=58&descSize=18"
+    alt="Precious Adebayo Adeniran Banner"
+    width="100%"
+  />
 </p>
 
 <p align="center">
@@ -158,8 +162,16 @@ AI & Automation
 # GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://ghstats.dev/api/card?username=adeniranprecious002-ux&theme=github_dark" />
-  <img height="170" src="https://ghstats.dev/api/languages?username=adeniranprecious002-ux&theme=github_dark" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=adeniranprecious002-ux&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    height="170"
+    alt="Precious Adebayo Adeniran GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=adeniranprecious002-ux&layout=compact&theme=tokyonight&hide_border=true"
+    height="170"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
